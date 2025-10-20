@@ -1,0 +1,35 @@
+{
+    "panels": {
+        "mihomo": [
+            {
+                "url": "https://aa.vpnreal.net/",
+                "description": "Главная XBoard-панель"
+            }
+        ]
+    },
+    "onlineSupport": [
+        {
+            "url": "https://t.me/salavat05",
+            "description": "Поддержка Telegram",
+            "apiBaseUrl": "https://t.me/salavat05",
+            "wsBaseUrl": "wss://t.me/salavat05"
+        }
+    ],
+    "subscription": {
+        "urls": [
+            {
+                "url": "https://aa.vpnreal.net/api/v2/subscription-encrypt/pRn2XJ2i6JJU4N2VnhzjY",
+                "description": "Подписка Mihomo XBoard",
+                "endpoints": {
+                    "v2": {
+                        "path": "/api/v2/subscription-encrypt/{token}",
+                        "requiresToken": true,
+                        "method": "GET",
+                        "description": "Зашифрованная подписка XBoard"
+                    }
+                }
+            }
+        ]
+    }
+}
+
