@@ -10,9 +10,7 @@
     "onlineSupport": [
         {
             "url": "https://t.me/salavat05",
-            "description": "Поддержка Telegram",
-            "apiBaseUrl": "https://t.me/salavat05",
-            "wsBaseUrl": "wss://t.me/salavat05"
+            "description": "Поддержка Telegram"
         }
     ],
     "subscription": {
